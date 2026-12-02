@@ -1,3 +1,4 @@
+
 def reverse_number(n):
     rev = 0
 
@@ -16,7 +17,7 @@ def gcd(a, b):
 
     return a
 
-def isprime(n):
+def is_prime(n):
     if n <= 1:
         return False
 
@@ -110,5 +111,9 @@ def count_primes_up_to(n):
         num += 1
 
     return cnt
+
+
+if __name__ == "__main__":
+    print("++++++")
 
         
