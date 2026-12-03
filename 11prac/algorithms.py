@@ -1,5 +1,6 @@
 
 def reverse_number(n):
+    """Возвращает целое число n с цифрами в обратном порядке."""
     rev = 0
 
     while(n > 0):
@@ -10,6 +11,7 @@ def reverse_number(n):
     return rev
 
 def gcd(a, b):
+    """Возвращает наибольший общий делитель чисел a и b (алгоритм Евклида)"""
     while b != 0:
         temp = b
         b = a % b
@@ -18,6 +20,10 @@ def gcd(a, b):
     return a
 
 def is_prime(n):
+<<<<<<< HEAD
+=======
+    """Проверка числа n на простоту, возвращает True/False"""
+>>>>>>> 5785de3 (completed 11prac)
     if n <= 1:
         return False
 
@@ -32,6 +38,7 @@ def is_prime(n):
     return True
 
 def fibonacci(n):
+    """Возвращает n-ое число из ряда Фибоначчи для n >= 0"""
     if n == 0:
         return 0
 
@@ -48,6 +55,7 @@ def fibonacci(n):
     return curr
 
 def max_increasing_len(arr):
+    """Находит максимальную длину непрерывного строго возрастающего подотрезка arr"""
     if len(arr) == 0:
         return 0
 
@@ -63,6 +71,7 @@ def max_increasing_len(arr):
     return best
 
 def sqrt_newton(n, eps=1e-6):
+    """Приближённо вычисляет квадратный корень из неотрицательного числа n с заданной точностью eps"""
     if n == 0:
         return 0.0
 
@@ -74,6 +83,7 @@ def sqrt_newton(n, eps=1e-6):
     return x
 
 def second_max(arr):
+    """Принимает список чисел arr и возвращает второй по величине элемент среди различных значений списка"""
     if len(arr) < 2:
         return None
 
@@ -92,6 +102,7 @@ def second_max(arr):
     return m2
 
 def count_primes_up_to(n):
+    """Подсчитывает, сколько простых чисел содержится в диапазоне от 2 до целого числа n включительно"""
     cnt = 0
     num = 2
 
