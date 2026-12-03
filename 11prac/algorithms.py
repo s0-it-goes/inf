@@ -1,3 +1,4 @@
+
 def reverse_number(n):
     """Возвращает целое число n с цифрами в обратном порядке."""
     rev = 0
@@ -19,7 +20,14 @@ def gcd(a, b):
     return a
 
 def is_prime(n):
+<<<<<<< HEAD
     """Проверка числа n на простоту, возвращает True/False"""
+=======
+<<<<<<< HEAD
+=======
+    """Проверка числа n на простоту, возвращает True/False"""
+>>>>>>> 5785de3 (completed 11prac)
+>>>>>>> 9890493eff8d2851fa2f5133c883be3c69556ed2
     if n <= 1:
         return False
 
@@ -118,5 +126,9 @@ def count_primes_up_to(n):
         num += 1
 
     return cnt
+
+
+if __name__ == "__main__":
+    print("++++++")
 
         
