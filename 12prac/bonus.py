@@ -40,7 +40,7 @@ def on_no_hover(event):
 
 root = tk.Tk()
 root.title("Вопрос")
-root.geometry("460x260")
+root.geometry("800x600")
 root.resizable(False, False)
 
 label = tk.Label(root, text="Ты гей?", font=("Arial", 16), wraplength=420, justify="center")
