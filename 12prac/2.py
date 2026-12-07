@@ -16,7 +16,7 @@ yellow.grid(row=2, column=0)
 red.grid(row=3, column=0)
 
 for btn in (green, yellow, red):
-    btn.grid_configure(padx=250)
+    btn.grid_configure(padx=200)
     btn.configure(bg='orange', fg="white")
 
 root.mainloop()

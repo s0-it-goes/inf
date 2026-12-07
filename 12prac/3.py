@@ -8,9 +8,9 @@ def guess(user_input: str):
         if int(user_input) == r:
             label.config(text="Ты угадал!")
         elif int(user_input) > r:
-            label.config(text="Меньше!")
+            label.config(text="Меньше")
         elif int(user_input) < r:
-            label.config(text="Больше!")
+            label.config(text="Больше")
     except ValueError:
         label.config(text="Введено не число")
 
