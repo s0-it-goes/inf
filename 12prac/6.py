@@ -7,14 +7,8 @@ course = {
     "JPY": 0.52
 }
 
-
 def convert(RUB):
     try:
-        usd.config(text="USD: 0$")
-        eur.config(text="EUR: 0€")
-        gpb.config(text="GPB: 0£")
-        jpy.config(text="JPY: 0¥")
-
         RUB = float(RUB)
         
         usd.config(text=f"USD: {RUB/course['USD']:.2f}$")
@@ -23,7 +17,10 @@ def convert(RUB):
         jpy.config(text=f"JPY: {RUB/course['JPY']:.2f}¥")
         
     except ValueError:
-        return
+        usd.config(text="USD: 0.00$")
+        eur.config(text="EUR: 0.00€")
+        gpb.config(text="GPB: 0.00£")
+        jpy.config(text="JPY: 0.00¥")
 
 root = tk.Tk()
 
@@ -43,10 +40,10 @@ label = tk.Label(
     font=("Arial", 16, "bold"),
 )
 
-usd = tk.Label(root, text="USD: 0$", fg="green")
-eur = tk.Label(root, text="EUR: 0€", fg="blue")
-gpb = tk.Label(root, text="GPB: 0£", fg="darkblue")
-jpy = tk.Label(root, text="JPY: 0¥", fg="red")
+usd = tk.Label(root, text="USD: 0.00$", fg="green")
+eur = tk.Label(root, text="EUR: 0.00€", fg="blue")
+gpb = tk.Label(root, text="GPB: 0.00£", fg="darkblue")
+jpy = tk.Label(root, text="JPY: 0.00¥", fg="red")
 
 for cur in (usd, eur, gpb, jpy):
     cur.configure(font=("Arial", 14, "bold"))

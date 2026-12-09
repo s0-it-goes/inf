@@ -7,11 +7,13 @@ def show_message():
 
 root = tk.Tk()
 root.title("Справочный центр")
-root.geometry("300x160")
+root.geometry("640x480")
 
 label = tk.Label(
     root,
-    text="Текст",
+    text="",
+    fg="green",
+    font=("Arial", 12)
 )
 
 button = tk.Button(root, text="Скажи мне что-нибудь", command=show_message)
